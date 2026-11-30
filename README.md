@@ -1,128 +1,105 @@
-# FreshCart Pro — React E-commerce
+# FreshCart — React E-commerce
 
-A professional React e-commerce portfolio project inspired by the Route Academy demo and built with the Route E-commerce API.
+A complete **React** storefront built on the Route Academy E-commerce API. Focused on real junior-level skills: API integration, auth, protected routes, cart, wishlist, checkout, validation, and polished UX.
 
-## Overview
+**Live:** [ecommerce-project-ten-teal.vercel.app](https://ecommerce-project-ten-teal.vercel.app)
 
-FreshCart Pro is a complete frontend e-commerce application focused on real-world React skills: API integration, authentication, protected routes, cart management, wishlist, checkout flow, validation, loading states, error handling, and responsive UI.
-
-## API
-
-Base URL:
-
-```txt
-https://ecommerce.routemisr.com/api/v1
-```
+---
 
 ## Features
 
-- Modern responsive homepage
-- Products page with search, category filter, and sorting
-- Product details page
-- Categories page
-- Brands page
-- Register and login flow
-- Token-based authentication
+- Responsive home, products, categories, and brands pages
+- Product search, category filter, and sorting
+- Product details with quantity selector
+- Register / login with token-based auth
 - Protected cart, wishlist, and checkout routes
-- Add to cart
-- Update cart item quantity
-- Remove cart item
-- Clear cart
-- Wishlist add/remove
-- Checkout session flow
-- Toast notifications
-- Form validation
-- Skeleton loading states
-- Empty states
-- Error states with retry actions
-- Realistic product badges, discounts, stock, and delivery notes
-- Product quantity selector
-- Coupon UI with demo coupon `KARIM10`
-- Order summary with subtotal, discount, shipping, and total
-- Payment method selection
-- Order success page
-- Professional footer and newsletter section
-- Clean folder structure
+- Cart: add, update quantity, remove, clear
+- Wishlist add / remove
+- Checkout session + order success page
+- Toast notifications, form validation
+- Skeleton loaders, empty states, and error states with retry
+- Coupon UI (demo: `KARIM10`) and order summary
 
-## Tech Stack
+---
 
-- React
-- Vite
-- React Router DOM
-- JavaScript
-- CSS3
-- REST API
-- Lucide React icons
+## Tech stack
 
-## Folder Structure
+| Tool | Role |
+|------|------|
+| React | UI |
+| Vite | Build tooling |
+| React Router DOM | Routing |
+| Lucide React | Icons |
+| CSS3 | Styling |
+| Route E-commerce API | Backend data & auth |
 
-```txt
-src/
-  components/
-  context/
-  pages/
-  services/
-  utils/
-```
+**API base URL:** `https://ecommerce.routemisr.com/api/v1`
 
-## Main API endpoints used
+---
 
-```txt
-GET    /products
-GET    /products/:id
-GET    /categories
-GET    /brands
-POST   /auth/signup
-POST   /auth/signin
-GET    /cart
-POST   /cart
-PUT    /cart/:productId
-DELETE /cart/:productId
-GET    /wishlist
-POST   /wishlist
-DELETE /wishlist/:productId
-POST   /orders/checkout-session/:cartId
-```
-
-## Run Locally
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+Optional — copy env example and adjust if needed:
 
 ```bash
-npm run build
+cp .env.example .env
 ```
-
-## Environment
-
-Create `.env` from `.env.example` if needed:
 
 ```env
 VITE_API_BASE_URL=https://ecommerce.routemisr.com/api/v1
 ```
 
-## Portfolio Value
+```bash
+npm run build    # production build
+npm run preview  # preview build
+```
 
-This project demonstrates practical frontend skills required for junior React roles, including API integration, component architecture, authentication, protected routes, state management, validation, responsive design, and user experience polish.
+---
+
+## Project structure
+
+```txt
+src/
+  components/   # Shared UI (navbar, cards, skeletons, …)
+  context/      # Auth, cart, wishlist, toast
+  pages/        # Route screens
+  services/     # API calls
+  utils/        # Helpers
+```
+
+---
+
+## Main API endpoints
+
+```txt
+GET/POST     /products, /products/:id
+GET          /categories, /brands
+POST         /auth/signup, /auth/signin
+GET/POST/PUT/DELETE  /cart …
+GET/POST/DELETE      /wishlist …
+POST         /orders/checkout-session/:cartId
+```
+
+---
+
+## Why this project
+
+Shows practical frontend skills for React roles: component structure, API work, auth flows, protected routes, state management, validation, and responsive UI polish.
+
+---
 
 ## Author
 
-Karim Ehab Mohamed
+**Menna Mohamed** — Frontend Developer
 
-- GitHub: https://github.com/karimelprins
-- LinkedIn: https://www.linkedin.com/in/karim-ehab-4a10902a6
-- Email: karimehabmohamedmohamed@gmail.com
+- GitHub: https://github.com/mennamohamed111675
+- Live demo: https://ecommerce-project-ten-teal.vercel.app
+- LinkedIn: https://www.linkedin.com/in/menna-mohamed-765056382
+- Email: mennamohamed111675@gmail.com
 
-
-## Latest Premium UX Upgrade
-
-- Wishlist heart toggle: white when inactive, red when active, second click removes from wishlist.
-- Animated premium homepage hero.
-- Auto-playing category slider powered by API categories.
-- Cleaner, darker, modern visual system.
-- Removed generic filler sections and replaced them with conversion-focused store sections.
-- Upgraded product cards with stronger visual hierarchy.
+License: MIT
